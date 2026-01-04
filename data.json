@@ -1,0 +1,14 @@
+{
+  "articles": [
+    {"image": "foto1.jpg", "title": "Premye Atik", "description": "Deskripsyon foto 1" },
+    {"image": "foto2.jpg", "title": "Dezyèm Atik", "description": "Deskripsyon foto 2" },
+    { "image": "foto3.jpg", "title": "Atik 3", "description": "Deskripsyon 3" },
+    { "image": "foto4.jpg", "title": "Atik 4", "description": "Deskripsyon 4" },
+    { "image": "foto5.jpg", "title": "Atik 5", "description": "Deskripsyon 5" },
+    { "image": "foto6.jpg", "title": "Atik 6", "description": "Deskripsyon 6" },
+    { "image": "foto7.jpg", "title": "Atik 7", "description": "Deskripsyon 7" },
+    { "image": "foto8.jpg", "title": "Atik 8", "description": "Deskripsyon 8" },
+    { "image": "foto9.jpg", "title": "Atik 9", "description": "Deskripsyon 9" },
+    { "image": "foto10.jpg", "title": "Atik 10","description":"Deskripsyon 10" }
+  ]
+}
